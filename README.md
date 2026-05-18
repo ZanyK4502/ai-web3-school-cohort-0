@@ -45,10 +45,48 @@ If WCB Agent API access is needed, keep secrets only in local environment variab
 - `submissions/`: records of links submitted to WCB or other platforms
 - `templates/`: reusable note templates
 
+## Week 1 Learning Goal
+
+Week 1 focuses on building shared vocabulary and turning existing AI/Web3 basics into Hackathon-ready project thinking.
+
+Main topics:
+
+- LLM, Prompt, Context, RAG, Agent
+- Network, Cryptography, Wallet, Smart Contract
+- early Hackathon direction selection
+
+Expected records:
+
+- daily learning notes in `daily/`
+- task or concept notes in `tasks/`
+- no-code or AI-assisted experiments in `experiments/`
+- Handbook questions and feedback in `handbook-feedback/`
+- Hackathon ideas and project framing in `hackathon/`
+
+## Learning Agent Initialization
+
+This repository was initialized with help from a Learning Agent.
+
+The agent helped:
+
+- read the AI x Web3 School Learning Agent prompt and Handbook entry
+- create the initial repository structure
+- draft README, learner profile, learning plan, daily note template, task note template, and Handbook feedback template
+- create the first daily note and Hackathon idea file
+- initialize Git, create the GitHub public repository, and push the first commit after confirmation
+
+I manually confirmed:
+
+- repository name: `ai-web3-school-cohort-0`
+- visibility: public
+- learner profile: AI 基础有基础, Web3 基础有基础, 无代码, Hackathon 项目方向
+- daily time budget: 不固定
+- output language: 中文为主
+- the first local commit and GitHub push
+
 ## Current Status
 
 - GitHub repo name: `ai-web3-school-cohort-0`
 - Visibility target: public
-- Remote status: pending GitHub CLI login or manual remote creation
+- Remote status: pushed to GitHub
 - First daily note: `daily/2026-05-18.md`
-
